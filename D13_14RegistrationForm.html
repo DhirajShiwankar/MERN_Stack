@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+</head>
+
+<body>
+    <H3>Employee Registration Form</H3>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Employee Personal Details</legend>
+
+            <label>Enter Name :</label>
+            <input type="text" name="name" placeholder="Enter your Name" required autofocus>
+            <br><br>
+
+            <label>Employee Id :</label>
+            <input type="text" name="empid" minlength="3" maxlength="10" required>
+            <br><br>
+
+            <label>Email :</label>
+            <input type="email" name="email" placeholder="Enter Email" required>
+            <br><br>
+
+            <label>Password :</label>
+            <input type="password" name="password" placeholder="Enter Password" required>
+            <br><br>
+
+            <label>Date of Joining :</label>
+            <input type="date" name="joingdate" required>
+            <br><br>
+
+            <label>Mobile Number :</label>
+            <input type="tel" name="mobilenumber" pattern="[0-9]{10}" placeholder="Enter mobile number" required>
+            <br><br>
+
+            <label>Department :</label>
+            <input list="department" name="department" placeholder="Select department">
+
+            <datalist id="department">
+                <option value="IT">
+                <option value="HR">
+                <option value="Development">
+                <option value="Testing">
+                <option value="Marketing">
+            </datalist>
+            <br><br>
+
+            <label>Gender :</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label>Skills :</label>
+            <br>
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+            <input type="checkbox" name="skills" value="Python"> Python
+            <input type="checkbox" name="skills" value="Java"> Java
+            <br><br>
+
+            <label>Experience :</label>
+            <input type="range" name="experience" min="0" max="15">
+            <br><br>
+
+            <label>Salary :</label>
+            <input type="number" name="salary" min="10000" max="200000" placeholder="Enter salary">
+            <br><br>
+
+            <label>Profile Colour :</label>
+            <input type="color" name="colour">
+            <br><br>
+
+            <label>Address :</label>
+            <br>
+            <textarea name="address" rows="4" cols="40" placeholder="Enter Address"></textarea>
+            <br><br>
+
+            <button type="submit">Register Employee</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+    </form>
+
+    <h2>Employee Attendance Report</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+
+        <thead>
+            <tr>
+                <th colspan="8">PSK Technologies - Attendance Report</th>
+            </tr>
+
+            <tr>
+                <th>Employee ID</th>
+                <th>Employee Name</th>
+                <th>Department</th>
+                <th>Attendance Date</th>
+                <th>Check-in Time</th>
+                <th>Check-out Time</th>
+                <th>Attendance Status</th>
+                <th>Total Working Hours</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>EMP101</td>
+                <td>Dhiraj</td>
+                <td>IT</td>
+                <td>28-12-2026</td>
+                <td>09:00 AM</td>
+                <td>06:00 PM</td>
+                <td>Present</td>
+                <td>9 Hours</td>
+            </tr>
+
+            <tr>
+                <td>EMP102</td>
+                <td>Rahul</td>
+                <td>HR</td>
+                <td>28-12-2026</td>
+                <td>09:15 AM</td>
+                <td>06:15 PM</td>
+                <td>Present</td>
+                <td>9 Hours</td>
+            </tr>
+
+            <tr>
+                <td>EMP103</td>
+                <td>Amit</td>
+                <td>Development</td>
+                <td>28-12-2026</td>
+                <td>--</td>
+                <td>--</td>
+                <td>Absent</td>
+                <td>0 Hours</td>
+            </tr>
+
+            <tr>
+                <td>EMP104</td>
+                <td>Priya</td>
+                <td>Testing</td>
+                <td>28-12-2026</td>
+                <td>09:30 AM</td>
+                <td>06:30 PM</td>
+                <td>Present</td>
+                <td>9 Hours</td>
+            </tr>
+
+            <tr>
+                <td>EMP105</td>
+                <td>Neha</td>
+                <td>Marketing</td>
+                <td>28-12-2026</td>
+                <td>--</td>
+                <td>--</td>
+                <td>Absent</td>
+                <td>0 Hours</td>
+            </tr>
+        </tbody>
+
+
+        <tfoot>
+            <tr>
+                <th colspan="7">Total Employees</th>
+                <td>5</td>
+            </tr>
+
+            <tr>
+                <th colspan="7">Present Employees</th>
+                <td>3</td>
+            </tr>
+
+            <tr>
+                <th colspan="7">Absent Employees</th>
+                <td>2</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</body>
+
+</html>
