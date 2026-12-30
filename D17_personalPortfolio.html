@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dhiraj | Frontend Web Developer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #222;
+        }
+
+        /* Navigation */
+
+        header {
+            background-color: #101828;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 28px;
+        }
+
+        nav h2 span {
+            color: #00bcd4;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: #00bcd4;
+        }
+
+        /* Home */
+
+        #home {
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 10%;
+            gap: 40px;
+        }
+
+        .home-content {
+            max-width: 550px;
+        }
+
+        .home-content h1 {
+            font-size: 55px;
+            color: #101828;
+            margin: 10px 0;
+        }
+
+        .home-content h2 {
+            color: #00a5bd;
+            margin-bottom: 20px;
+        }
+
+        .home-content p {
+            line-height: 1.8;
+        }
+
+        .tagline {
+            margin: 20px 0;
+            color: #00a5bd;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #00a5bd;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .home-image img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #00bcd4;
+        }
+
+        /* Common Section */
+
+        section:not(#home) {
+            padding: 60px 10%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 32px;
+            color: #101828;
+            margin-bottom: 35px;
+        }
+
+        #about p {
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        #about h3 {
+            text-align: center;
+            margin: 20px;
+        }
+
+        /* Skills */
+
+        .skill-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .skill-box {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .skill-box h3 {
+            color: #00a5bd;
+            margin-bottom: 15px;
+        }
+
+        .skill-box p {
+            margin: 10px 0;
+        }
+
+        /* Projects */
+
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .project-box {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .project-box img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .project-box h3 {
+            color: #00a5bd;
+            margin-bottom: 10px;
+        }
+
+        .project-box p {
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .project-box a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #008ca0;
+            text-decoration: none;
+        }
+
+        /* Education */
+
+        .education-box {
+            background-color: white;
+            padding: 25px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .education-box h3 {
+            color: #00a5bd;
+            margin-bottom: 10px;
+        }
+
+        .education-box p {
+            line-height: 1.7;
+        }
+
+        /* Contact */
+
+        #contact {
+            text-align: center;
+            line-height: 2.5;
+        }
+
+        #contact a {
+            color: #008ca0;
+            text-decoration: none;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #101828;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            #home {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .skill-container {
+                grid-template-columns: 1fr;
+            }
+
+            .project-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2>Dhiraj<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- 1. Home Section -->
+    <section id="home">
+
+        <div class="home-content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Dhiraj</h1>
+
+            <h2>Frontend Web Developer</h2>
+
+            <p>
+                I am a passionate developer interested in creating
+                modern, responsive and user-friendly websites.
+                I enjoy learning new technologies and building
+                practical projects.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+        <div class="home-image">
+            <img src="img/me.jpeg" alt="Dhiraj profile photograph">
+        </div>
+
+    </section>
+
+
+    <!-- 2. About Me -->
+    <section id="about">
+
+        <h2 class="heading">About Me</h2>
+
+        <p>
+            Hello! My name is Dhiraj. I am a final-year
+            Bachelor of Technology student and an intern
+            at PSK Technologies.
+
+            I have knowledge of HTML, CSS, JavaScript,
+            Python and Java. I am interested in frontend
+            web development and software development.
+
+            My goal is to become a skilled software developer
+            and work with a professional IT company.
+        </p>
+
+        <h3>Career Goals</h3>
+
+        <p>
+            My career goal is to improve my programming skills,
+            learn modern web technologies and develop
+            real-world applications.
+        </p>
+
+    </section>
+
+
+    <!-- 3. Technical Skills -->
+    <section id="skills">
+
+        <h2 class="heading">Technical Skills</h2>
+
+        <div class="skill-container">
+
+            <div class="skill-box">
+                <h3>Programming Languages</h3>
+                <p>JavaScript</p>
+                <p>Python</p>
+                <p>Java</p>
+                <p>C</p>
+                <p>C++</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Frontend Technologies</h3>
+                <p>HTML5</p>
+                <p>CSS3</p>
+                <p>JavaScript</p>
+                <p>Bootstrap</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Backend Technologies</h3>
+                <p>Python</p>
+                <p>Flask</p>
+                <p>Node.js (Learning)</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Database & Tools</h3>
+                <p>MySQL</p>
+                <p>Git</p>
+                <p>GitHub</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. My Projects -->
+    <section id="projects">
+
+        <h2 class="heading">My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-box">
+
+                <h3>AgriConnect</h3>
+
+                <p>
+                    An agriculture-based social networking
+                    platform where farmers can share information,
+                    communicate and explore crop trends.
+                </p>
+
+                <h4>Technologies:</h4>
+                <p>HTML, CSS, JavaScript, Python</p>
+
+                <a href="#" target="_blank">View Project</a>
+
+            </div>
+
+
+            <div class="project-box">
+                <h3>Employee Management System</h3>
+
+                <p>
+                    A web-based employee management page
+                    containing employee registration forms
+                    and attendance management tables.
+                </p>
+
+                <h4>Technologies:</h4>
+                <p>HTML, CSS, JavaScript</p>
+
+                <a href="#" target="_blank">View Project</a>
+
+            </div>
+
+
+            <div class="project-box">
+
+                <h3>Training & Internship Portal</h3>
+
+                <p>
+                    A multi-page website that provides
+                    information about training courses,
+                    internships and company details.
+                </p>
+
+                <h4>Technologies:</h4>
+                <p>HTML5, CSS3</p>
+
+                <a href="#" target="_blank">View Project</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. Education & Experience -->
+    <section id="education">
+
+        <h2 class="heading">Education & Experience</h2>
+
+        <div class="education-box">
+
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p>DBATU Affiliated University</p>
+            <p>Final Year</p>
+
+        </div>
+
+        <div class="education-box">
+
+            <h3>Diploma in Computer Technology</h3>
+            <p>Government Polytechnic, Sakoli</p>
+            <p>2021 - 2024</p>
+            <p>Aggregate: 77.20%</p>
+
+        </div>
+
+        <div class="education-box">
+
+            <h3>Internship - PSK Technologies</h3>
+            <p>
+                Currently working as an intern and improving
+                my technical knowledge through practical
+                development tasks and projects.
+            </p>
+
+        </div>
+
+        <div class="education-box">
+
+            <h3>Web Development Training</h3>
+            <p>Webakruti (WebGurukul), Nagpur</p>
+            <p>Python and Flask Web Development</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 6. Contact Section -->
+    <section id="contact">
+
+        <h2 class="heading">Contact Me</h2>
+
+        <p>Email: dhirajshivankar90@gmail.com</p>
+
+        <p>Mobile: +91 8698900722</p>
+
+        <p>Location: Nagpur, Maharashtra, India</p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/dhiraj-shiwankar-456799358/" target="_blank">Visit LinkedIn</a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/DhirajShiwankar" target="_blank">Visit GitHub</a>
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Dhiraj | Personal Portfolio Website
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
