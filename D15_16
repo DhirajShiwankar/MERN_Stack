@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Welcome to PSK Technologies. Explore IT training courses, internships and practical learning opportunities.">
+
+    <title>PSK Technologies IT Training & Internship</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>PSK Technologies</h1>
+        <p>Learn Today, Build Tomorrow</p>
+    </header>
+
+    <nav aria-label="Main navigation" tabindex="0">
+        <a href="index.html">Home</a> |
+        <a href="courses.html">Courses</a> |
+        <a href="about.html">About Us</a> |
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Welcome to PSK Technologies</h2>
+
+            <img src="img/Pskimg.png" alt="Students learning practical IT skills during training" width="400">
+
+            <p>
+                PSK Technologies provides IT training and internship
+                opportunities for students who want to improve their
+                technical knowledge and practical skills.
+            </p>
+        </section>
+
+        <section>
+            <h2>Our Training Introduction Video</h2>
+
+            <video width="500" controls>
+                <source src="video/intro.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section>
+            <h2>Company Audio Introduction</h2>
+
+            <audio controls>
+                <source src="audio/introAudio.mp3" type="audio/mpeg">
+            </audio>
+        </section>
+
+        <section>
+            <h2>Watch Our IT Training Video</h2>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/videoseries?si=GCbtaAePYybwpzYL&amp;list=PLON3BPLEFhfc"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PSK Technologies. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
